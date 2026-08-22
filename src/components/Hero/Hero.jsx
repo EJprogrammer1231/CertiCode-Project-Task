@@ -23,7 +23,7 @@ function Hero() {
 					</a>
 				</div>
 			</div>
-
+      
 			<div className="image-placeholder hero-placeholder reveal-up">
 				<img className="hero-image" src={restaurantImage} alt="Savvy Spin Laundry Hub logo" />
 			</div>
